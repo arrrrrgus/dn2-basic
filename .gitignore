@@ -1,0 +1,8 @@
+app.ts
+readme.md
+# *.txt
+
+dir1/
+
+.env*
+!.env.example
